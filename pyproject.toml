@@ -1,0 +1,7 @@
+[project]
+name = "kldb-job-platform"
+version = "0.1.0"
+description = "Continously maps German job postings to KldB occupation codes to show which occupations are in demand, where and how that changes."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
